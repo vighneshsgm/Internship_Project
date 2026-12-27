@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Details</title>
+</head>
+<body>
+    <h1>Employee Details</h1>
+        <div id="output"></div>
+    <script>
+        let employeeData =
+            JSON.parse(localStorage.getItem("employeeData"));
+
+        console.log(employeeData);
+        document.querySelector("#output").innerHTML=`
+
+            <p>Name: ${employeeData.name}</p>
+
+            <p>Employee ID: ${employeeData.id}</p>
+            <p>Age: ${employeeData.age}</p>
+            <p>Gender: ${employeeData.gender}</p>
+            <p>Designation: ${employeeData.designation}</p>
+            <p>Email: ${employeeData.email}</p>
+            <p>Department: ${employeeData.department}</p>
+            <p>Salary: ${employeeData.salary}</p>
+            <p>City: ${employeeData.city}</p>
+        `;
+    </script>
+  </body>
+</html>
